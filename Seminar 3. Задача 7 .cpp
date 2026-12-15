@@ -21,7 +21,7 @@ int main() {
     std::vector<double> heights;
 
     for (double t = 0.0; t <= t_max; t += dt) {
-        times.push_back(t);
+        times.push_back(t);// Сохраняем текущее время и текущую высоту в конец соответствующих векторов
         heights.push_back(calculateHeight(v0, g, t));
     }
 
