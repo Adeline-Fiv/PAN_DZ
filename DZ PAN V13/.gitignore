@@ -1,6 +1,4 @@
 *.exe
 *.o
-*.obj
-*.pdb
 __pycache__/
 .venv/
